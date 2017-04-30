@@ -1,0 +1,5 @@
+== PDF Generator
+
+* for tables, it makes sense to use a smaller font - otherwise the text will not fit
+* asciidoc formatted cells fall back to the default layout styles (font-size) and do not use the smaller size. 
+  So try to avoid them.
